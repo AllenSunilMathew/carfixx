@@ -1,17 +1,11 @@
 {
-  "name": "carserver",
+  "name": "carfixxserver",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
-"scripts": {
-  "start": "node server.js"
-
-},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
-    "json-server": "^1.0.0-beta.3"
+    "json-server": "^0.17.4"
   }
 }
