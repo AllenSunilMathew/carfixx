@@ -1,33 +1,55 @@
 {
   "vehicles": [
     {
-      "id": "1",
-      "name": "Honda Civic",
-      "status": "Running"
-    },
-    {
-      "id": "2",
-      "name": "Toyota Corolla",
-      "status": "Needs Service"
-    },
-    {
-      "id": "09ca",
-      "vehicleName": "BMW",
-      "modelNumber": "qwgh124",
-      "vehicleNumber": "KL23AP03690",
-      "services": "Engine Check",
-      "date": "2025-09-11",
-      "remarks": "engine compalint",
-      "worksDone": "engine clearnce",
+      "id": 1,
+      "vehicleName": "Mercedes G-Wagon",
+      "modelNumber": "G63",
+      "vehicleNumber": "KL-07-AB-1234",
+      "services": "Oil Change",
+      "date": "2025-09-10",
+      "remarks": "Changed engine oil",
+      "worksDone": "Oil Filter replaced",
       "status": "Completed"
+    },
+    {
+      "id": 2,
+      "vehicleName": "Toyota Fortuner",
+      "modelNumber": "Legender",
+      "vehicleNumber": "KL-11-CD-5678",
+      "services": "Brake Service",
+      "date": "2025-09-05",
+      "remarks": "Brake pads worn out",
+      "worksDone": "Replaced brake pads",
+      "status": "In Progress"
+    },
+    {
+      "vehicleName": "innova",
+      "modelNumber": "adb345",
+      "vehicleNumber": "jk 23 pp 1234",
+      "services": "Oil Change",
+      "date": "2025-09-06",
+      "remarks": "ertyuio",
+      "worksDone": "wertyuio",
+      "status": "In Progress",
+      "id": 3
     }
   ],
-  "services": [
+  "serviceHistory": [
     {
-      "id": "1",
-      "vehicleId": 1,
-      "type": "Oil Change",
-      "date": "2025-09-10"
+      "id": 1,
+      "carModel": "Mercedes G-Wagon",
+      "serviceType": "Oil Change",
+      "date": "2025-09-10",
+      "cost": 12000,
+      "notes": "Replaced engine oil and filter"
+    },
+    {
+      "id": 2,
+      "carModel": "Toyota Fortuner",
+      "serviceType": "Brake Service",
+      "date": "2025-09-05",
+      "cost": 8000,
+      "notes": "Brake pads replaced"
     }
   ]
 }
